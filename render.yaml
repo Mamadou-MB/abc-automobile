@@ -1,0 +1,25 @@
+# ---------------------------------------------------------
+# Render – déploiement d'ABC Automobile
+#   Créer un "Blueprint" sur Render pointant sur ce dépôt.
+#   Render construit l'image Docker et injecte automatiquement $PORT.
+# ---------------------------------------------------------
+services:
+  - type: web
+    name: abc-automobile
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /
+    # region: frankfurt   # décommenter si souhaité
+    # envVars:
+    #   - key: PORT
+    #     value: 10000    # Render l'injecte déjà ; à renseigner seulement si besoin
+#
+# --- Alternative SANS Docker : Render "Static Site" ---
+# services:
+#   - type: web
+#     name: abc-automobile
+#     runtime: static
+#     buildCommand: npm run build
+#     staticPublishPath: ./dist
+

@@ -1,0 +1,12 @@
+{
+  "name": "abc-automobile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ABC Automobile – African Business Company. Site statique.",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "serve": "node build.mjs && npx serve dist"
+  },
+  "engines": { "node": ">=18" }
+}

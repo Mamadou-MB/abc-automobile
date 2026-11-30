@@ -1,0 +1,36 @@
+# Serveur statique ABC Automobile (généré depuis le template au démarrage)
+server {
+    listen ${PORT};
+    server_name _;
+
+    root /usr/share/nginx/html;
+    index index.html;
+
+    charset utf-8;
+
+    # Routing SPA + 404
+    location / {
+        try_files $uri $uri/ =404;
+    }
+
+    # Cache des assets
+    location ~* \.(?:jpg|jpeg|png|gif|webp|svg|ico)$ {
+        expires 30d;
+        add_header Cache-Control "public";
+        access_log off;
+    }
+    location ~* \.(?:css|js)$ {
+        expires 1d;
+        add_header Cache-Control "public";
+    }
+
+    # En-têtes de sécurité
+    add_header X-Content-Type-Options "nosniff" always;
+    add_header X-Frame-Options "SAMEORIGIN" always;
+    add_header Referrer-Policy "strict-origin-when-cross-origin" always;
+
+    # Compression
+    gzip on;
+    gzip_types text/plain text/css application/javascript application/json image/svg+xml;
+    gzip_min_length 256;
+}
