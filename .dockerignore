@@ -1,0 +1,17 @@
+# Files not needed inside the image (ASCII only)
+.git
+.gitignore
+.dockerignore
+Dockerfile
+render.yaml
+README.md
+docs
+_original
+
+# Internal documents (not public)
+*.pdf
+
+# OS noise
+desktop.ini
+Thumbs.db
+.DS_Store

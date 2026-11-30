@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ABC Automobile – African Business Company</title>
+  <meta name="description" content="ABC Automobile, filiale d'African Business Company : une sélection de véhicules fiables, élégants et accessibles. Service personnalisé, transparent et rapide.">
+  <meta name="theme-color" content="#111111">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="ABC Automobile – African Business Company">
+  <meta property="og:description" content="Une sélection de véhicules fiables et élégants, avec un service personnalisé, transparent et rapide.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="Voiturer%20ABC/bkc%20home.jpeg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="Voiturer%20ABC/Projet%20ABC.png">
+
+  <!-- Bootstrap d'abord, puis nos styles pour pouvoir surcharger -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="Style.css" rel="stylesheet">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="80">
+
+  <a class="skip-link" href="#home">Aller au contenu</a>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top custom-navbar" aria-label="Navigation principale">
+    <div class="container">
+      <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="#home">
+        <img src="Voiturer%20ABC/Projet%20ABC.png" alt="ABC Automobile" width="48" height="48" class="rounded">
+        <span class="brand-text">African Business Company</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+              aria-controls="mainNav" aria-expanded="false" aria-label="Ouvrir le menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Nos Voitures</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">À propos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main">
+  <!-- Hero -->
+  <section id="home" class="hero d-flex align-items-center text-center">
+    <div class="container">
+      <h1 class="display-4 fw-bold text-white">Roulez en toute sécurité avec notre gamme de voitures</h1>
+      <p class="lead text-light mx-auto hero-lead">
+        ABC Automobile est votre partenaire de confiance pour l'achat de véhicules de qualité.
+        Découvrez notre sélection de voitures adaptées à tous vos besoins, accompagnée d'un service
+        client moderne et professionnel. Un parcours d'achat simple, rapide et fiable grâce à notre
+        présence digitale innovante.
+      </p>
+      <div class="btn-container">
+        <a class="my-btn" href="#services">Découvrir nos modèles</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services : carrousel -->
+  <section id="services" class="py-5">
+    <div class="container">
+      <h2 class="fw-bold text-center mb-4">Roulez l'esprit tranquille ! Nous nous occupons de tout.</h2>
+
+      <div class="slider-wrap">
+        <button class="slider-btn prev" aria-label="Voiture précédente" type="button"><i class="bi bi-chevron-left"></i></button>
+
+        <div class="slider" id="carsSlider" role="group" aria-label="Sélection de voitures" tabindex="0">
+          <!-- voiture 1 -->
+          <article class="slide">
+            <img class="slide-img" src="Voiturer%20ABC/Toyota%20Corolla1.jpg" alt="Toyota Corolla" loading="lazy">
+            <div class="slide-text">
+              <span class="slide-title">Toyota Corolla</span>
+              <button class="btn btn-light btn-sm mt-2 voir-detail" type="button"
+                data-nom="Toyota Corolla Hybride"
+                data-image="Voiturer%20ABC/Toyota%20Corolla1.jpg"
+                data-prix=""
+                data-annee="2022"
+                data-km="20 791 km"
+                data-puissance=""
+                data-options="Essence Automatique, Full options">Voir détails</button>
+            </div>
+          </article>
+
+          <!-- voiture 2 -->
+          <article class="slide">
+            <img class="slide-img" src="Voiturer%20ABC/Hyundai%20Santafe.jpg" alt="Hyundai Santafe" loading="lazy">
+            <div class="slide-text">
+              <span class="slide-title">Hyundai Santafe</span>
+              <button class="btn btn-light btn-sm mt-2 voir-detail" type="button"
+                data-nom="Hyundai Santafe Hev Hybride"
+                data-image="Voiturer%20ABC/Hyundai%20Santafe.jpg"
+                data-prix="13 000 000 FCFA TTC"
+                data-annee="2021"
+                data-km="107 207 km"
+                data-puissance=""
+                data-options="Full option">Voir détails</button>
+            </div>
+          </article>
+
+          <!-- voiture 3 -->
+          <article class="slide">
+            <img class="slide-img" src="Voiturer%20ABC/Hyundai%20Sonata%202018.jpg" alt="Hyundai Sonata 2018" loading="lazy">
+            <div class="slide-text">
+              <span class="slide-title">Hyundai Sonata 2018</span>
+              <button class="btn btn-light btn-sm mt-2 voir-detail" type="button"
+                data-nom="Hyundai Sonata 2018"
+                data-image="Voiturer%20ABC/Hyundai%20Sonata%202018.jpg"
+                data-prix="42 000 €"
+                data-annee="2018"
+                data-km="15 965 km"
+                data-puissance=""
+                data-options="LIMITED | NAV | PANO ROOF | CAMERA | HEATED SEATS & STEERING">Voir détails</button>
+            </div>
+          </article>
+
+          <!-- voiture 4 -->
+          <article class="slide">
+            <img class="slide-img" src="Voiturer%20ABC/Toyota%20RAV4.jpg" alt="Toyota Rav4 LE" loading="lazy">
+            <div class="slide-text">
+              <span class="slide-title">Toyota Rav4 LE</span>
+              <button class="btn btn-light btn-sm mt-2 voir-detail" type="button"
+                data-nom="Toyota Rav4 LE"
+                data-image="Voiturer%20ABC/Toyota%20RAV4.jpg"
+                data-prix="15 000 000 FCFA TTC"
+                data-annee="2021"
+                data-km="45 922 km"
+                data-puissance=""
+                data-options="Essence automatique, Full options">Voir détails</button>
+            </div>
+          </article>
+
+          <!-- voiture 5 -->
+          <article class="slide">
+            <img class="slide-img" src="Voiturer%20ABC/Toyota%20Camry.jpg" alt="Toyota Camry SE Hybride" loading="lazy">
+            <div class="slide-text">
+              <span class="slide-title">Toyota Camry SE Hybride</span>
+              <button class="btn btn-light btn-sm mt-2 voir-detail" type="button"
+                data-nom="Toyota Camry SE Hybride"
+                data-image="Voiturer%20ABC/Toyota%20Camry.jpg"
+                data-prix="28 000 €"
+                data-annee="2018"
+                data-km="98 611 km"
+                data-puissance=""
+                data-options="Essence Automatique, Full options">Voir détails</button>
+            </div>
+          </article>
+
+          <!-- voiture 6 -->
+          <article class="slide">
+            <img class="slide-img" src="Voiturer%20ABC/Hyndai%20Tucson.jpg" alt="Hyundai Tucson SE LIMITED AWD" loading="lazy">
+            <div class="slide-text">
+              <span class="slide-title">Hyundai Tucson SE LIMITED AWD</span>
+              <button class="btn btn-light btn-sm mt-2 voir-detail" type="button"
+                data-nom="Hyundai Tucson SE LIMITED AWD"
+                data-image="Voiturer%20ABC/Hyndai%20Tucson.jpg"
+                data-prix="11 000 000 FCFA TTC"
+                data-annee="2017"
+                data-km=""
+                data-puissance="180 ch"
+                data-options="Intérieur cuir">Voir détails</button>
+            </div>
+          </article>
+
+          <!-- voiture 7 -->
+          <article class="slide">
+            <img class="slide-img" src="Voiturer%20ABC/Toyota%20XSE6.jpg" alt="Toyota XSE6" loading="lazy">
+            <div class="slide-text">
+              <span class="slide-title">Toyota XSE6</span>
+              <button class="btn btn-light btn-sm mt-2 voir-detail" type="button"
+                data-nom="Toyota XSE6"
+                data-image="Voiturer%20ABC/Toyota%20XSE6.jpg"
+                data-prix="28 000 €"
+                data-annee="2019"
+                data-km="48 544 km"
+                data-puissance="180 ch"
+                data-options="Extérieur Noir/Blanc, Intérieur cuir rouge, Full options">Voir détails</button>
+            </div>
+          </article>
+
+          <!-- voiture 8 -->
+          <article class="slide">
+            <img class="slide-img" src="Voiturer%20ABC/Hyundai%20Sonata%202020.jpg" alt="Hyundai Sonata 2020" loading="lazy">
+            <div class="slide-text">
+              <span class="slide-title">Hyundai Sonata 2020</span>
+              <button class="btn btn-light btn-sm mt-2 voir-detail" type="button"
+                data-nom="Hyundai Sonata Limited"
+                data-image="Voiturer%20ABC/Hyundai%20Sonata%202020.jpg"
+                data-prix="6 500 000 FCFA TTC"
+                data-annee="2020"
+                data-km="86 853 km"
+                data-puissance="180 ch"
+                data-options="Essence Automatique">Voir détails</button>
+            </div>
+          </article>
+        </div>
+
+        <button class="slider-btn next" aria-label="Voiture suivante" type="button"><i class="bi bi-chevron-right"></i></button>
+      </div>
+
+      <div class="slider-dots" id="sliderDots" role="tablist" aria-label="Choisir une voiture"></div>
+    </div>
+  </section>
+
+  <!-- À propos -->
+  <section id="about" class="about-split py-5">
+    <div class="container">
+      <h2 class="fw-bold mb-4">À propos de nous</h2>
+
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-7">
+          <div class="about-card">
+            <div class="about-badge">AFRICAN BUSINESS COMPANY</div>
+            <p class="about-text">
+              Chez ABC, nous sommes passionnés par l'automobile et déterminés à offrir à nos clients le meilleur du marché.
+              Nous proposons une sélection soigneusement choisie de voitures fiables, élégantes et adaptées à tous les besoins,
+              que ce soit pour un usage personnel ou professionnel.
+            </p>
+            <div class="about-mission">
+              <strong>Notre mission est simple :</strong> vous accompagner dans le choix du véhicule qui correspond parfaitement à votre préférence,
+              votre budget et vos attentes. Avec ABC, vous bénéficiez d'un service personnalisé, transparent et rapide,
+              pour que l'achat de votre voiture devienne une belle expérience.
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-5">
+          <div class="about-photo">
+            <img src="Voiturer%20ABC/bkc%20Apropos.jpg" alt="Véhicule ABC" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-5">
+    <div class="container">
+      <h2 class="ContactezNous mb-4">Contactez-nous</h2>
+      <div class="row g-4">
+        <!-- Réseaux + infos -->
+        <div class="col-lg-4">
+          <h3 class="h5 mb-3">Suivez-nous</h3>
+          <div class="social-icons mb-4">
+            <a href="https://www.facebook.com/africainbusinesscompany" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="https://www.instagram.com/africainbusinesscompany/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="https://x.com/contactsabcsn" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)"><i class="bi bi-twitter-x"></i></a>
+            <a href="https://www.tiktok.com/@africain_business" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+          </div>
+          <ul class="list-unstyled contact-info">
+            <!-- TODO: renseigner le vrai numéro de téléphone -->
+            <li><i class="bi bi-telephone me-2"></i><span>Téléphone : sur demande</span></li>
+            <li><i class="bi bi-envelope me-2"></i><a href="mailto:contactsabcsn@gmail.com">contactsabcsn@gmail.com</a></li>
+          </ul>
+        </div>
+
+        <!-- Formulaire -->
+        <div class="col-lg-8">
+          <h3 class="h5 mb-3">Laissez vos informations pour être contacté</h3>
+          <form action="https://api.web3forms.com/submit" method="POST" class="contact-form" id="contactForm">
+            <!-- Clé publique Web3Forms -->
+            <input type="hidden" name="access_key" value="e6e0cd1c-fac1-42ad-99fe-8b90d882a675">
+            <input type="hidden" name="subject" value="Nouveau contact depuis le site ABC Automobile">
+            <!-- Anti-spam : champ piège invisible -->
+            <input type="checkbox" name="botcheck" class="visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <div class="row">
+              <div class="col-md-6 mb-3">
+                <label class="form-label visually-hidden" for="nom">Nom</label>
+                <input type="text" id="nom" name="nom" class="form-control" placeholder="Nom" required>
+              </div>
+              <div class="col-md-6 mb-3">
+                <label class="form-label visually-hidden" for="prenom">Prénom</label>
+                <input type="text" id="prenom" name="prenom" class="form-control" placeholder="Prénom" required>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-md-6 mb-3">
+                <label class="form-label visually-hidden" for="telephone">Numéro de téléphone</label>
+                <input type="tel" id="telephone" name="telephone" class="form-control" placeholder="Numéro de téléphone" required>
+              </div>
+              <div class="col-md-6 mb-3">
+                <label class="form-label visually-hidden" for="email">Email</label>
+                <input type="email" id="email" name="email" class="form-control" placeholder="Email (facultatif)">
+              </div>
+            </div>
+            <div class="mb-3">
+              <label class="form-label visually-hidden" for="message">Message</label>
+              <textarea id="message" name="message" class="form-control" rows="5" placeholder="Message" required></textarea>
+            </div>
+            <button type="submit" class="my-btn">Envoyer</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal Détails -->
+  <div class="modal fade" id="carModal" tabindex="-1" aria-labelledby="carTitle" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header bg-dark text-white">
+          <h3 class="modal-title h5" id="carTitle"></h3>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fermer"></button>
+        </div>
+        <div class="modal-body row g-3">
+          <div class="col-md-6">
+            <img id="carImage" src="" class="img-fluid rounded shadow" alt="" loading="lazy">
+          </div>
+          <div class="col-md-6">
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item"><strong>Prix :</strong> <span id="carPrix"></span></li>
+              <li class="list-group-item"><strong>Année :</strong> <span id="carAnnee"></span></li>
+              <li class="list-group-item"><strong>Kilométrage :</strong> <span id="carKm"></span></li>
+              <li class="list-group-item"><strong>Puissance :</strong> <span id="carPuissance"></span></li>
+              <li class="list-group-item"><strong>Options :</strong> <span id="carOptions"></span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <a href="#contact" class="btn btn-red" data-bs-dismiss="modal">Je suis intéressé</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p class="texte mb-0">© <span id="year">2025</span> African Business Company · Tous droits réservés</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+  <script src="Script.js" defer></script>
+</body>
+</html>
